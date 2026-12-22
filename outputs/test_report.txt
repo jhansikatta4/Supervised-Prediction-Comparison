@@ -1,0 +1,28 @@
+
+SUPERVISED PREDICTION COMPARISON - TEST REPORT
+
+Test Case ID: TC01
+Input: Wine dataset test samples
+Expected: Predictions count matches test samples
+Actual: Prediction count matched
+Result: PASSED
+
+Test Case ID: TC02
+Input: Classification accuracy
+Expected: Accuracy between 0 and 1
+Actual: Accuracy was within the valid range
+Result: PASSED
+
+Test Case ID: TC03
+Input: Synthetic delivery dataset
+Expected: Regression prediction count matches test samples
+Actual: Prediction count matched
+Result: PASSED
+
+Test Case ID: TC04
+Input: Two identical delivery inputs
+Expected: Both predictions should be identical
+Actual: Both predictions were identical
+Result: PASSED
+
+Overall Status: ALL TESTS PASSED

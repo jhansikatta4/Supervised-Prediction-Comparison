@@ -1,0 +1,45 @@
+CLASSIFICATION PREDICTIONS
+--------------------------
+Actual: 0, Predicted: 0
+Actual: 2, Predicted: 2
+Actual: 0, Predicted: 0
+Actual: 1, Predicted: 1
+Actual: 1, Predicted: 1
+Actual: 1, Predicted: 0
+Actual: 0, Predicted: 0
+Actual: 2, Predicted: 2
+Actual: 2, Predicted: 2
+Actual: 0, Predicted: 0
+Actual: 1, Predicted: 1
+Actual: 1, Predicted: 1
+Actual: 1, Predicted: 1
+Actual: 1, Predicted: 1
+Actual: 1, Predicted: 1
+Actual: 1, Predicted: 1
+Actual: 1, Predicted: 1
+Actual: 2, Predicted: 2
+Actual: 1, Predicted: 1
+Actual: 2, Predicted: 2
+Actual: 2, Predicted: 2
+Actual: 0, Predicted: 0
+Actual: 2, Predicted: 2
+Actual: 1, Predicted: 1
+Actual: 1, Predicted: 1
+Actual: 1, Predicted: 1
+Actual: 1, Predicted: 1
+Actual: 0, Predicted: 0
+Actual: 0, Predicted: 0
+Actual: 0, Predicted: 0
+Actual: 0, Predicted: 0
+Actual: 0, Predicted: 0
+Actual: 0, Predicted: 0
+Actual: 2, Predicted: 2
+Actual: 0, Predicted: 0
+Actual: 2, Predicted: 2
+
+REGRESSION PREDICTIONS
+----------------------
+Actual: 58, Predicted: 57.94
+Actual: 28, Predicted: 28.02
+Actual: 15, Predicted: 15.12
+Actual: 23, Predicted: 23.03

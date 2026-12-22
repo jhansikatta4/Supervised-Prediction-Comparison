@@ -1,0 +1,19 @@
+SUPERVISED PREDICTION COMPARISON
+================================
+
+CLASSIFICATION RESULTS
+----------------------
+Logistic Regression Accuracy: 1.0000
+KNN Accuracy: 0.9444
+SVM Accuracy: 1.0000
+Selected Model: Logistic Regression
+Test Accuracy: 0.9722
+
+REGRESSION RESULTS
+------------------
+Dummy MAE: 10.7500
+Linear Regression MAE: 0.0957
+Polynomial Regression MAE: 0.1000
+Selected Model: Linear Regression
+Test MAE: 0.0580
+Test R2 Score: 1.0000
